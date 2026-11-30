@@ -10,15 +10,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/YaFSHAfCSvMMNLduG">
+<a href="https://share.google/ixjfiEFyjh5NnqIFW">
   <img src="https://img.shields.io/badge/🚀_GET_CLIENT-22D3EE?style=for-the-badge&logo=anthropic&logoColor=black&labelColor=0891B2" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/YaFSHAfCSvMMNLduG">
+<a href="https://share.google/ixjfiEFyjh5NnqIFW">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_SOURCE-0891B2?style=for-the-badge&logo=github&logoColor=white&labelColor=0E7490" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/YaFSHAfCSvMMNLduG">
+<a href="https://share.google/ixjfiEFyjh5NnqIFW">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-0E7490?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=155E75" height="50"/>
 </a>
 
@@ -234,7 +234,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/YaFSHAfCSvMMNLduG">
+<a href="https://share.google/ixjfiEFyjh5NnqIFW">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_CLIENT-22D3EE?style=for-the-badge&logo=anthropic&logoColor=black&labelColor=0891B2" height="55"/>
 </a>
 
